@@ -1,0 +1,1302 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cece Case Studio | Casing HP Estetik & Premium</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#fdf2f8',
+                            100: '#fce7f3',
+                            200: '#fbcfe8',
+                            300: '#f9a8d4',
+                            400: '#f472b6',
+                            500: '#ec4899',
+                            600: '#db2777',
+                            700: '#be185d',
+                            900: '#831843',
+                        },
+                        cream: '#FAF8F5',
+                        charcoal: '#1C1917'
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 40px -10px rgba(0,0,0,0.06)',
+                        'case': '0 22px 38px -12px rgba(28, 25, 23, 0.28), 0 8px 16px -6px rgba(28, 25, 23, 0.12)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom styling untuk efek realistis pada mockup casing HP */
+        body {
+            background-color: #FAF8F5;
+            color: #1C1917;
+        }
+
+        /* Efek pantulan cahaya realistis pada permukaan casing */
+        .case-gloss {
+            background: linear-gradient(135deg, rgba(255,255,255,0.45) 0%, rgba(255,255,255,0.08) 45%, rgba(255,255,255,0) 50%, rgba(255,255,255,0.18) 100%);
+        }
+
+        .case-matte {
+            background-image: radial-gradient(rgba(255,255,255,0.12) 1px, transparent 0);
+            background-size: 6px 6px;
+        }
+
+        /* Animasi melayang lembut untuk hero mockup */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px) rotate(-3deg); }
+            50% { transform: translateY(-10px) rotate(-1deg); }
+        }
+        @keyframes floatSlowReverse {
+            0%, 100% { transform: translateY(0px) rotate(4deg); }
+            50% { transform: translateY(-8px) rotate(2deg); }
+        }
+        .animate-float-1 {
+            animation: floatSlow 5s ease-in-out infinite;
+        }
+        .animate-float-2 {
+            animation: floatSlowReverse 6s ease-in-out infinite;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF8F5;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #E7E5E4;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #D6D3D1;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-200 selection:text-brand-900 overflow-x-hidden">
+
+    <!-- Top Promo Bar -->
+    <div class="bg-charcoal text-white text-xs sm:text-sm py-2.5 px-4 text-center relative z-40">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-2">
+            <span class="inline-flex items-center gap-1.5 font-medium text-brand-300">
+                <i class="fa-solid fa-sparkles"></i> PROMO SPESIAL CECE:
+            </span>
+            <span>Pakai kode</span>
+            <button onclick="copyPromoCode('CECE10')" class="bg-white/15 hover:bg-white/25 border border-white/20 px-2 py-0.5 rounded-md font-mono font-bold text-brand-200 transition cursor-pointer" title="Klik untuk salin kode">
+                CECE10 <i class="fa-regular fa-copy text-[10px] ml-1"></i>
+            </button>
+            <span>diskon 10% atau</span>
+            <button onclick="copyPromoCode('HEMAT20K')" class="bg-white/15 hover:bg-white/25 border border-white/20 px-2 py-0.5 rounded-md font-mono font-bold text-amber-300 transition cursor-pointer" title="Klik untuk salin kode">
+                HEMAT20K <i class="fa-regular fa-copy text-[10px] ml-1"></i>
+            </button>
+            <span class="hidden md:inline">untuk potongan langsung Rp 20.000!</span>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-30 bg-cream/85 backdrop-blur-md border-b border-stone-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center gap-2.5 group">
+                <div class="w-10 h-10 rounded-2xl bg-gradient-to-tr from-brand-600 to-rose-400 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition">
+                    <i class="fa-solid fa-mobile-screen-button text-lg"></i>
+                </div>
+                <div>
+                    <span class="font-display font-extrabold text-xl tracking-tight text-charcoal block leading-none">Cece<span class="text-brand-600">.case</span></span>
+                    <span class="text-[11px] text-stone-500 font-medium tracking-wide">Aesthetic Case Studio</span>
+                </div>
+            </a>
+
+            <!-- Navigation Links (Desktop) -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-600">
+                <a href="#katalog" class="hover:text-brand-600 transition">Katalog Casing</a>
+                <a href="#promo-section" class="hover:text-brand-600 transition">Kode Promo</a>
+                <a href="#keunggulan" class="hover:text-brand-600 transition">Kualitas Bahan</a>
+                <a href="https://wa.me/6288289304839?text=Halo%20Kak%20Cece,%20saya%20mau%20tanya-tanya%20casing%20HP%20nih!" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-600 transition flex items-center gap-1.5">
+                    <i class="fa-brands fa-whatsapp text-emerald-600 text-base"></i> Chat Cece
+                </a>
+            </nav>
+
+            <!-- Right Actions -->
+            <div class="flex items-center gap-2.5 sm:gap-3">
+                <a href="https://wa.me/6288289304839?text=Halo%20Kak%20Cece,%20saya%20mau%20tanya%20stok%20casing%20HP" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100 transition">
+                    <i class="fa-brands fa-whatsapp text-sm"></i>
+                    <span>0882-8930-4839</span>
+                </a>
+
+                <button onclick="toggleCart(true)" class="relative inline-flex items-center gap-2 bg-charcoal hover:bg-stone-800 text-white px-4 py-2.5 rounded-full text-sm font-semibold shadow-sm transition active:scale-95 cursor-pointer">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="hidden sm:inline">Keranjang</span>
+                    <span id="cart-badge" class="bg-brand-500 text-white text-xs font-bold w-5 h-5 rounded-full flex items-center justify-center">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-8 pb-16 sm:pt-14 sm:pb-24 overflow-hidden">
+        <!-- Decorative blobs -->
+        <div class="absolute top-10 left-1/4 w-72 h-72 bg-brand-200/40 rounded-full blur-3xl -z-10"></div>
+        <div class="absolute bottom-0 right-10 w-80 h-80 bg-amber-200/40 rounded-full blur-3xl -z-10"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Copywriting -->
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-stone-200/80 shadow-xs text-xs font-semibold text-stone-700">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                        Ready Stock iPhone, Samsung, Xiaomi, OPPO & Vivo
+                    </div>
+
+                    <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl text-charcoal tracking-tight leading-[1.12]">
+                        Bikin HP Kamu Makin <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 via-rose-500 to-amber-500">Aesthetic</span> & Terlindungi.
+                    </h1>
+
+                    <p class="text-stone-600 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Koleksi casing HP premium pilihan <strong>Cece</strong>. Desain eksklusif anti-menguning, perlindungan kamera maksimal, dan bisa langsung order cepat via WhatsApp!
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
+                        <a href="#katalog" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-charcoal hover:bg-stone-800 text-white font-semibold px-7 py-4 rounded-2xl shadow-lg shadow-stone-900/15 transition transform hover:-translate-y-0.5">
+                            <span>Belanja Sekarang</span>
+                            <i class="fa-solid fa-arrow-down text-xs"></i>
+                        </a>
+                        <a href="https://wa.me/6288289304839?text=Halo%20Kak%20Cece,%20mau%20tanya%20casing%20untuk%20tipe%20HP%20saya%20dong!" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-white hover:bg-emerald-50 text-charcoal border border-stone-200 hover:border-emerald-300 font-semibold px-6 py-4 rounded-2xl transition">
+                            <i class="fa-brands fa-whatsapp text-emerald-600 text-xl"></i>
+                            <span>Tanya Tipe HP ke Cece</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-xs sm:text-sm text-stone-500 font-medium">
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-shield-halved text-brand-600"></i>
+                            <span>Shockproof Bumper</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-camera text-brand-600"></i>
+                            <span>Camera Lens Guard</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-truck-fast text-brand-600"></i>
+                            <span>Kirim Seluruh Indonesia</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Realistic 3D Phone Case Showcase -->
+                <div class="lg:col-span-5 flex items-center justify-center relative py-6">
+                    <div class="relative w-full max-w-[360px] h-[380px] flex items-center justify-center">
+                        
+                        <!-- Back Mockup Case (Aura Gradient MagSafe) -->
+                        <div class="animate-float-2 absolute right-3 sm:right-6 top-2 w-44 sm:w-48 h-80 sm:h-88 rounded-[38px] p-2 bg-gradient-to-b from-stone-800 to-stone-950 shadow-case border-[3px] border-stone-700/80">
+                            <!-- Inner Case Body -->
+                            <div class="w-full h-full rounded-[30px] relative overflow-hidden bg-gradient-to-br from-rose-200 via-fuchsia-200 to-indigo-200 flex flex-col items-center justify-center">
+                                <!-- Gloss reflection -->
+                                <div class="absolute inset-0 case-gloss pointer-events-none"></div>
+                                <!-- Realistic Camera Bump -->
+                                <div class="absolute top-3.5 left-3.5 w-20 h-20 rounded-2xl bg-white/45 backdrop-blur-md border border-white/70 shadow-md p-1.5 grid grid-cols-2 gap-1.5">
+                                    <div class="rounded-full bg-stone-900 border-2 border-stone-400 flex items-center justify-center shadow-inner">
+                                        <div class="w-3 h-3 rounded-full bg-indigo-950 ring-1 ring-cyan-400/40"></div>
+                                    </div>
+                                    <div class="rounded-full bg-stone-900 border-2 border-stone-400 flex items-center justify-center shadow-inner">
+                                        <div class="w-3 h-3 rounded-full bg-indigo-950 ring-1 ring-cyan-400/40"></div>
+                                    </div>
+                                    <div class="rounded-full bg-stone-900 border-2 border-stone-400 flex items-center justify-center shadow-inner col-span-1">
+                                        <div class="w-3 h-3 rounded-full bg-indigo-950 ring-1 ring-cyan-400/40"></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center gap-1">
+                                        <div class="w-2 h-2 rounded-full bg-amber-100 border border-stone-300"></div>
+                                        <div class="w-1.5 h-1.5 rounded-full bg-stone-700"></div>
+                                    </div>
+                                </div>
+                                <!-- MagSafe Ring -->
+                                <div class="mt-12 w-24 h-24 rounded-full border-[5px] border-white/85 shadow-sm flex flex-col items-center justify-end pb-1">
+                                    <div class="w-1.5 h-4 bg-white/85 rounded-full -mb-5"></div>
+                                </div>
+                                <span class="mt-8 text-[10px] font-display font-bold tracking-widest uppercase text-stone-700/60">CECE STUDIO</span>
+                            </div>
+                        </div>
+
+                        <!-- Front Hero Mockup Case (Midnight Ribbon Coquette) -->
+                        <div class="animate-float-1 relative -left-8 sm:-left-10 top-6 w-48 sm:w-52 h-84 sm:h-92 rounded-[40px] p-2.5 bg-gradient-to-b from-rose-300 via-pink-200 to-rose-300 shadow-case border-[3px] border-white">
+                            <div class="w-full h-full rounded-[31px] relative overflow-hidden bg-[#FFF9FB] flex flex-col items-center justify-center">
+                                <!-- Subtle glossy sheen -->
+                                <div class="absolute inset-0 case-gloss pointer-events-none z-10"></div>
+                                
+                                <!-- Realistic Triple Camera Module -->
+                                <div class="absolute top-3.5 left-3.5 w-21 h-21 rounded-[20px] bg-gradient-to-br from-rose-100 to-pink-50 border-2 border-rose-300/80 shadow-md p-1.5 grid grid-cols-2 gap-1.5 z-10">
+                                    <div class="w-8 h-8 rounded-full bg-gradient-to-tr from-stone-950 to-stone-800 border-2 border-rose-300 flex items-center justify-center shadow">
+                                        <div class="w-3.5 h-3.5 rounded-full bg-slate-900 ring-2 ring-sky-400/30"></div>
+                                    </div>
+                                    <div class="w-8 h-8 rounded-full bg-gradient-to-tr from-stone-950 to-stone-800 border-2 border-rose-300 flex items-center justify-center shadow">
+                                        <div class="w-3.5 h-3.5 rounded-full bg-slate-900 ring-2 ring-sky-400/30"></div>
+                                    </div>
+                                    <div class="w-8 h-8 rounded-full bg-gradient-to-tr from-stone-950 to-stone-800 border-2 border-rose-300 flex items-center justify-center shadow">
+                                        <div class="w-3.5 h-3.5 rounded-full bg-slate-900 ring-2 ring-sky-400/30"></div>
+                                    </div>
+                                    <div class="flex flex-col items-center justify-center gap-1">
+                                        <div class="w-2.5 h-2.5 rounded-full bg-amber-200 border border-stone-400"></div>
+                                        <div class="w-2 h-2 rounded-full bg-stone-800"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Coquette Ribbon Pattern SVG -->
+                                <svg class="w-full h-full opacity-90" viewBox="0 0 200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="150" cy="70" r="3" fill="#F472B6"/>
+                                    <circle cx="45" cy="145" r="2.5" fill="#FB7185"/>
+                                    <circle cx="165" cy="285" r="3" fill="#F472B6"/>
+                                    <!-- Aesthetic Ribbon Illustration -->
+                                    <g transform="translate(52, 145)">
+                                        <path d="M48 35C30 15 5 18 12 42C18 62 42 45 48 35Z" fill="#F472B6" stroke="#DB2777" stroke-width="2.5"/>
+                                        <path d="M48 35C66 15 91 18 84 42C78 62 54 45 48 35Z" fill="#F472B6" stroke="#DB2777" stroke-width="2.5"/>
+                                        <path d="M45 38C36 58 22 76 15 88" stroke="#DB2777" stroke-width="4" stroke-linecap="round"/>
+                                        <path d="M51 38C60 58 74 76 81 88" stroke="#DB2777" stroke-width="4" stroke-linecap="round"/>
+                                        <circle cx="48" cy="36" r="7" fill="#FBCFE8" stroke="#DB2777" stroke-width="2.5"/>
+                                    </g>
+                                    <text x="100" y="275" text-anchor="middle" fill="#BE185D" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="11" letter-spacing="2">CHÉRIE</text>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Floating Price Tag -->
+                        <div class="absolute bottom-4 right-2 bg-white/95 backdrop-blur-md px-4 py-3 rounded-2xl shadow-lg border border-stone-100 flex items-center gap-3 z-20">
+                            <div class="w-9 h-9 rounded-xl bg-brand-100 text-brand-600 flex items-center justify-center font-bold text-sm">
+                                <i class="fa-solid fa-tag"></i>
+                            </div>
+                            <div>
+                                <p class="text-[11px] text-stone-500 font-medium">Mulai dari</p>
+                                <p class="font-display font-extrabold text-charcoal text-base">Rp 45.000</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Voucher Banner Section -->
+    <section id="promo-section" class="py-8 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="bg-gradient-to-r from-charcoal via-stone-900 to-brand-950 rounded-3xl p-6 sm:p-8 text-white shadow-xl relative overflow-hidden">
+            <div class="absolute -right-10 -top-10 w-48 h-48 bg-brand-500/20 rounded-full blur-2xl"></div>
+            <div class="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+                <div>
+                    <span class="inline-block px-3 py-1 rounded-full bg-brand-500/20 border border-brand-400/30 text-brand-300 text-xs font-bold tracking-wider uppercase mb-2">
+                        Voucher Hemat Cece
+                    </span>
+                    <h2 class="font-display font-bold text-2xl sm:text-3xl">Klaim Kode Promo Sebelum Checkout!</h2>
+                    <p class="text-stone-300 text-sm mt-1">Klik kode di bawah untuk menyalin, lalu tempelkan di keranjang belanja.</p>
+                </div>
+
+                <!-- Voucher Cards -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 w-full lg:w-auto">
+                    <!-- Voucher 1 -->
+                    <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-3.5 flex items-center justify-between gap-4">
+                        <div>
+                            <p class="text-xs text-brand-300 font-semibold">Diskon 10% Semua Item</p>
+                            <p class="font-mono font-bold text-lg tracking-wide text-white">CECE10</p>
+                        </div>
+                        <button onclick="copyPromoCode('CECE10')" class="px-3 py-2 rounded-xl bg-brand-500 hover:bg-brand-600 text-white text-xs font-bold transition cursor-pointer shrink-0">
+                            Salin
+                        </button>
+                    </div>
+
+                    <!-- Voucher 2 -->
+                    <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-3.5 flex items-center justify-between gap-4">
+                        <div>
+                            <p class="text-xs text-amber-300 font-semibold">Potongan Rp 20.000</p>
+                            <p class="font-mono font-bold text-lg tracking-wide text-white">HEMAT20K</p>
+                        </div>
+                        <button onclick="copyPromoCode('HEMAT20K')" class="px-3 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-charcoal text-xs font-bold transition cursor-pointer shrink-0">
+                            Salin
+                        </button>
+                    </div>
+
+                    <!-- Voucher 3 -->
+                    <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-3.5 flex items-center justify-between gap-4">
+                        <div>
+                            <p class="text-xs text-emerald-300 font-semibold">Subsidi Ongkir Rp 15rb</p>
+                            <p class="font-mono font-bold text-lg tracking-wide text-white">GRATISONGKIR</p>
+                        </div>
+                        <button onclick="copyPromoCode('GRATISONGKIR')" class="px-3 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-charcoal text-xs font-bold transition cursor-pointer shrink-0">
+                            Salin
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Katalog Produk Section -->
+    <section id="katalog" class="py-12 sm:py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section Header & Filter -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+            <div>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-charcoal">Koleksi Casing Pilihan</h2>
+                <p class="text-stone-500 mt-2 text-sm sm:text-base">Pilih desain favoritmu, tentukan merek & tipe HP, lalu masukkan ke keranjang.</p>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="flex flex-wrap items-center gap-2" id="category-filters">
+                <button onclick="filterProducts('all')" data-filter="all" class="filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-charcoal text-white transition cursor-pointer">
+                    Semua Koleksi
+                </button>
+                <button onclick="filterProducts('aesthetic')" data-filter="aesthetic" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-stone-600 border border-stone-200 hover:border-stone-400 transition cursor-pointer">
+                    Aesthetic & Cute
+                </button>
+                <button onclick="filterProducts('magsafe')" data-filter="magsafe" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-stone-600 border border-stone-200 hover:border-stone-400 transition cursor-pointer">
+                    MagSafe Clear
+                </button>
+                <button onclick="filterProducts('armor')" data-filter="armor" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-stone-600 border border-stone-200 hover:border-stone-400 transition cursor-pointer">
+                    Matte & Shockproof
+                </button>
+            </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+            <!-- Produk dirender via JavaScript dengan ilustrasi casing HP realistis -->
+        </div>
+    </section>
+
+    <!-- Keunggulan Section -->
+    <section id="keunggulan" class="py-14 bg-white border-y border-stone-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="font-display font-bold text-2xl sm:text-3xl text-charcoal">Kenapa Beli Casing di Cece.case?</h2>
+                <p class="text-stone-500 text-sm sm:text-base mt-2">Bukan sekadar casing biasa, setiap produk dicek kualitasnya langsung oleh Cece sebelum dikirim.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-6 rounded-3xl bg-cream border border-stone-200/60">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-gem"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-charcoal">Anti-Yellowing Tech</h3>
+                    <p class="text-stone-500 text-sm mt-1.5 leading-relaxed">Bahan polycarbonate & TPU premium yang tahan lama dan tidak cepat menguning.</p>
+                </div>
+
+                <div class="p-6 rounded-3xl bg-cream border border-stone-200/60">
+                    <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-mobile-screen"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-charcoal">Lengkap Semua Tipe HP</h3>
+                    <p class="text-stone-500 text-sm mt-1.5 leading-relaxed">Tersedia untuk seri iPhone, Samsung Galaxy, Xiaomi/Redmi, OPPO, Vivo, hingga Realme.</p>
+                </div>
+
+                <div class="p-6 rounded-3xl bg-cream border border-stone-200/60">
+                    <div class="w-12 h-12 rounded-2xl bg-sky-100 text-sky-600 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-palette"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-charcoal">Print HD Tajam & Awet</h3>
+                    <p class="text-stone-500 text-sm mt-1.5 leading-relaxed">Tinta UV printing berkualitas tinggi, gambar timbul halus dan anti-luntur terkena keringat.</p>
+                </div>
+
+                <div class="p-6 rounded-3xl bg-cream border border-stone-200/60">
+                    <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-charcoal">Fast Response via WA</h3>
+                    <p class="text-stone-500 text-sm mt-1.5 leading-relaxed">Konsultasi tipe HP dan konfirmasi pesanan langsung dengan Cece tanpa ribet.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Hanya WhatsApp sebagai kontak medsos) -->
+    <footer class="bg-charcoal text-stone-300 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-stone-800">
+                <div>
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-9 h-9 rounded-xl bg-brand-600 flex items-center justify-center text-white">
+                            <i class="fa-solid fa-mobile-screen-button"></i>
+                        </div>
+                        <span class="font-display font-extrabold text-xl text-white">Cece<span class="text-brand-400">.case</span></span>
+                    </div>
+                    <p class="text-stone-400 text-sm mt-3 max-w-md">
+                        Toko casing HP estetik & berkualitas milik Cece. Melayani pengiriman ke seluruh Indonesia dengan packing bubble wrap tebal.
+                    </p>
+                </div>
+
+                <div class="flex flex-col sm:items-end gap-3">
+                    <p class="text-xs uppercase tracking-wider text-stone-400 font-semibold">Pemesanan & Layanan Pelanggan</p>
+                    <a href="https://wa.me/6288289304839?text=Halo%20Kak%20Cece,%20saya%20mau%20order%20casing%20HP" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 bg-emerald-600 hover:bg-emerald-500 text-white font-semibold px-5 py-3 rounded-2xl transition shadow-lg">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i>
+                        <div class="text-left">
+                            <span class="block text-[11px] text-emerald-100 leading-none">WhatsApp Official Cece</span>
+                            <span class="font-mono font-bold text-base">0882-8930-4839</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-stone-500 gap-4">
+                <p>&copy; 2026 Cece Case Studio (Cece). Hak Cipta Dilindungi.</p>
+                <p>Jam Operasional Chat WA: Setiap Hari 08.00 - 22.00 WIB</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/6288289304839?text=Halo%20Kak%20Cece,%20saya%20tertarik%20dengan%20casing%20HP%20di%20website%20Cece.case!" target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp Cece" class="fixed bottom-5 right-5 z-30 group flex items-center gap-2.5 bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-3.5 rounded-full shadow-xl shadow-emerald-900/25 transition-all hover:scale-105">
+        <i class="fa-brands fa-whatsapp text-2xl"></i>
+        <span class="font-semibold text-sm hidden sm:inline">Chat Cece</span>
+    </a>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="fixed top-20 right-4 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+    <!-- Modal Pilih Tipe HP & Varian Sebelum Masuk Keranjang -->
+    <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/60 backdrop-blur-xs">
+        <div class="bg-white rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl border border-stone-100 animate-[fadeIn_0.2s_ease-out]">
+            <div class="p-5 sm:p-6 border-b border-stone-100 flex items-center justify-between">
+                <h3 class="font-display font-bold text-lg text-charcoal" id="modal-title">Pilih Tipe HP</h3>
+                <button onclick="closeProductModal()" class="w-8 h-8 rounded-full bg-stone-100 hover:bg-stone-200 flex items-center justify-center text-stone-600 cursor-pointer">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="p-5 sm:p-6 space-y-5 max-h-[80vh] overflow-y-auto">
+                <!-- Preview Singkat Produk -->
+                <div class="flex items-center gap-4 bg-cream p-3.5 rounded-2xl border border-stone-200/60">
+                    <div id="modal-case-preview" class="w-16 h-24 rounded-xl flex items-center justify-center shrink-0 overflow-hidden shadow-sm"></div>
+                    <div>
+                        <span id="modal-badge" class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-brand-100 text-brand-700">Best Seller</span>
+                        <h4 id="modal-product-name" class="font-display font-bold text-base text-charcoal mt-1">Nama Casing</h4>
+                        <p id="modal-product-price" class="font-bold text-brand-600 text-sm mt-0.5">Rp 55.000</p>
+                    </div>
+                </div>
+
+                <!-- Pilih Merek HP -->
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-stone-500 mb-2">1. Pilih Merek HP</label>
+                    <div class="grid grid-cols-3 gap-2" id="brand-selector">
+                        <button type="button" onclick="selectPhoneBrand('iPhone')" class="brand-opt py-2.5 px-3 rounded-xl border text-xs font-semibold transition cursor-pointer bg-charcoal text-white border-charcoal">iPhone</button>
+                        <button type="button" onclick="selectPhoneBrand('Samsung')" class="brand-opt py-2.5 px-3 rounded-xl border border-stone-200 text-stone-700 hover:border-stone-400 text-xs font-semibold transition cursor-pointer">Samsung</button>
+                        <button type="button" onclick="selectPhoneBrand('Xiaomi / Redmi')" class="brand-opt py-2.5 px-3 rounded-xl border border-stone-200 text-stone-700 hover:border-stone-400 text-xs font-semibold transition cursor-pointer">Xiaomi / Redmi</button>
+                        <button type="button" onclick="selectPhoneBrand('OPPO')" class="brand-opt py-2.5 px-3 rounded-xl border border-stone-200 text-stone-700 hover:border-stone-400 text-xs font-semibold transition cursor-pointer">OPPO</button>
+                        <button type="button" onclick="selectPhoneBrand('Vivo')" class="brand-opt py-2.5 px-3 rounded-xl border border-stone-200 text-stone-700 hover:border-stone-400 text-xs font-semibold transition cursor-pointer">Vivo</button>
+                        <button type="button" onclick="selectPhoneBrand('Lainnya')" class="brand-opt py-2.5 px-3 rounded-xl border border-stone-200 text-stone-700 hover:border-stone-400 text-xs font-semibold transition cursor-pointer">Lainnya</button>
+                    </div>
+                </div>
+
+                <!-- Pilih / Tulis Tipe Seri HP -->
+                <div>
+                    <label for="phone-model-select" class="block text-xs font-bold uppercase tracking-wider text-stone-500 mb-2">2. Pilih Seri Tipe HP</label>
+                    <select id="phone-model-select" onchange="handleModelSelectChange()" class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-white text-sm font-medium text-charcoal focus:outline-none focus:ring-2 focus:ring-brand-500">
+                        <!-- Diisi dinamis berdasarkan merek -->
+                    </select>
+                    <input type="text" id="custom-phone-input" placeholder="Ketik tipe HP lengkap (contoh: Realme 11 Pro / Infinix Note 30)" class="hidden mt-2.5 w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500">
+                </div>
+
+                <!-- Jumlah -->
+                <div class="flex items-center justify-between pt-1">
+                    <span class="text-xs font-bold uppercase tracking-wider text-stone-500">3. Jumlah</span>
+                    <div class="flex items-center gap-3 bg-stone-100 p-1 rounded-xl">
+                        <button type="button" onclick="updateModalQty(-1)" class="w-8 h-8 rounded-lg bg-white shadow-2xs font-bold text-charcoal hover:bg-stone-50 cursor-pointer">-</button>
+                        <span id="modal-qty" class="font-bold text-sm w-6 text-center">1</span>
+                        <button type="button" onclick="updateModalQty(1)" class="w-8 h-8 rounded-lg bg-white shadow-2xs font-bold text-charcoal hover:bg-stone-50 cursor-pointer">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="p-5 sm:p-6 bg-stone-50 border-t border-stone-100 flex items-center gap-3">
+                <button onclick="confirmAddToCart()" class="w-full py-3.5 px-6 rounded-2xl bg-charcoal hover:bg-stone-800 text-white font-semibold text-sm shadow-md transition flex items-center justify-center gap-2 cursor-pointer">
+                    <i class="fa-solid fa-cart-plus"></i>
+                    <span>Masukkan ke Keranjang</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide-over Cart & WhatsApp Checkout Drawer -->
+    <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
+        <!-- Backdrop -->
+        <div onclick="toggleCart(false)" class="absolute inset-0 bg-black/50 backdrop-blur-xs transition-opacity"></div>
+
+        <!-- Drawer Panel -->
+        <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white shadow-2xl flex flex-col h-full">
+            <!-- Header -->
+            <div class="p-5 border-b border-stone-200 flex items-center justify-between bg-cream">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-solid fa-bag-shopping text-brand-600 text-lg"></i>
+                    <h3 class="font-display font-bold text-lg text-charcoal">Keranjang Belanja</h3>
+                </div>
+                <button onclick="toggleCart(false)" class="w-9 h-9 rounded-full bg-white border border-stone-200 hover:bg-stone-100 flex items-center justify-center text-stone-600 cursor-pointer">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Scrollable Content -->
+            <div class="flex-1 overflow-y-auto p-5 space-y-6">
+                
+                <!-- Empty State -->
+                <div id="cart-empty" class="text-center py-12 space-y-3">
+                    <div class="w-16 h-16 rounded-full bg-stone-100 text-stone-400 flex items-center justify-center mx-auto text-2xl">
+                        <i class="fa-solid fa-box-open"></i>
+                    </div>
+                    <h4 class="font-display font-bold text-charcoal">Keranjang masih kosong nih</h4>
+                    <p class="text-xs text-stone-500 max-w-xs mx-auto">Yuk pilih casing HP estetik favoritmu dan pakai kode promo dari Cece!</p>
+                    <button onclick="toggleCart(false)" class="mt-2 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-charcoal text-white text-xs font-semibold cursor-pointer">
+                        Lihat Katalog Casing
+                    </button>
+                </div>
+
+                <!-- Cart Items List -->
+                <div id="cart-items-container" class="space-y-3 hidden"></div>
+
+                <!-- Promo Code Section inside Cart -->
+                <div id="cart-promo-box" class="hidden bg-cream p-4 rounded-2xl border border-stone-200/80 space-y-2.5">
+                    <label class="block text-xs font-bold text-charcoal flex items-center justify-between">
+                        <span><i class="fa-solid fa-ticket text-brand-600 mr-1.5"></i>Punya Kode Promo Cece?</span>
+                        <span class="text-[11px] font-normal text-stone-500">Coba: CECE10 / HEMAT20K</span>
+                    </label>
+                    <div class="flex gap-2">
+                        <input type="text" id="promo-input" placeholder="Masukkan kode promo..." class="flex-1 px-3.5 py-2.5 rounded-xl border border-stone-300 bg-white text-xs font-mono uppercase focus:outline-none focus:ring-2 focus:ring-brand-500">
+                        <button type="button" onclick="applyPromoFromInput()" class="px-4 py-2.5 rounded-xl bg-charcoal hover:bg-stone-800 text-white text-xs font-bold transition cursor-pointer">
+                            Pakai
+                        </button>
+                    </div>
+                    <div id="promo-feedback" class="text-xs hidden"></div>
+                </div>
+
+                <!-- Form Data Pembeli untuk Format WhatsApp -->
+                <div id="checkout-form-box" class="hidden space-y-3 pt-2 border-t border-stone-200">
+                    <h4 class="font-display font-bold text-sm text-charcoal">Data Pengiriman (Untuk Format WA)</h4>
+                    <div>
+                        <label class="block text-xs font-medium text-stone-600 mb-1">Nama Penerima *</label>
+                        <input type="text" id="buyer-name" placeholder="Contoh: Nabila Putri" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-medium text-stone-600 mb-1">Alamat Lengkap / Kota *</label>
+                        <textarea id="buyer-address" rows="2" placeholder="Contoh: Jl. Melati No. 12, Kec. Tebet, Jakarta Selatan" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500"></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-medium text-stone-600 mb-1">Catatan Tambahan (Opsional)</label>
+                        <input type="text" id="buyer-note" placeholder="Contoh: Tolong packing bubble wrap ekstra ya Kak Cece" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500">
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Footer Summary & WhatsApp Checkout Button -->
+            <div id="cart-footer" class="hidden p-5 border-t border-stone-200 bg-stone-50 space-y-3">
+                <div class="space-y-1.5 text-sm">
+                    <div class="flex justify-between text-stone-600">
+                        <span>Subtotal Produk</span>
+                        <span id="summary-subtotal" class="font-semibold">Rp 0</span>
+                    </div>
+                    <div id="summary-discount-row" class="hidden flex justify-between text-emerald-600 font-medium">
+                        <span id="summary-discount-label">Diskon Promo</span>
+                        <span id="summary-discount">- Rp 0</span>
+                    </div>
+                    <div class="flex justify-between text-base font-display font-extrabold text-charcoal pt-2 border-t border-stone-200">
+                        <span>Total Estimasi</span>
+                        <span id="summary-total" class="text-brand-600">Rp 0</span>
+                    </div>
+                </div>
+
+                <button onclick="checkoutViaWhatsApp()" class="w-full py-3.5 px-5 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm shadow-lg shadow-emerald-600/20 transition flex items-center justify-center gap-2.5 cursor-pointer active:scale-[0.99]">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span>Pesan via WhatsApp Cece</span>
+                </button>
+                <p class="text-[11px] text-center text-stone-500">
+                    Otomatis diarahkan ke WA Cece (<strong>0882-8930-4839</strong>) dengan rincian pesananmu.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Application Logic -->
+    <script>
+        // Nomor WhatsApp Cece (Format Internasional Indonesia)
+        const CECE_WA_NUMBER = "6288289304839";
+
+        // Data Katalog Produk dengan Konfigurasi Desain Mockup Realistis
+        const products = [
+            {
+                id: "case-coquette",
+                name: "Chérie Ribbon Coquette Case",
+                category: "aesthetic",
+                badge: "Best Seller",
+                badgeColor: "bg-brand-100 text-brand-700",
+                price: 55000,
+                originalPrice: 75000,
+                material: "Glossy IMD Anti-Scratch + Camera Ring",
+                desc: "Desain pita coquette manis dengan lapisan glossy kilap mewah dan pelindung lensa kamera.",
+                theme: "coquette"
+            },
+            {
+                id: "case-aura-magsafe",
+                name: "Aura Sunset MagSafe Clear",
+                category: "magsafe",
+                badge: "MagSafe Strong",
+                badgeColor: "bg-purple-100 text-purple-700",
+                price: 68000,
+                originalPrice: 89000,
+                material: "Hybrid Acrylic Anti-Yellowing + Magnet",
+                desc: "Gradasi aura pastel transparan dilengkapi cincin magnet MagSafe kuat dan bumper sudut.",
+                theme: "aura"
+            },
+            {
+                id: "case-midnight-matte",
+                name: "Obsidian Frosted Matte Armor",
+                category: "armor",
+                badge: "Anti Sidik Jari",
+                badgeColor: "bg-stone-200 text-stone-800",
+                price: 49000,
+                originalPrice: 65000,
+                material: "Translucent Matte PC + Tactile Metal Buttons",
+                desc: "Bodi belakang frosted matte halus bebas bekas sidik jari dengan tombol metalik responsif.",
+                theme: "matte"
+            },
+            {
+                id: "case-matcha-wave",
+                name: "Matcha Cream Wavy Frame",
+                category: "aesthetic",
+                badge: "Favorit Cece",
+                badgeColor: "bg-emerald-100 text-emerald-700",
+                price: 52000,
+                originalPrice: 70000,
+                material: "Soft Silicone Velvet Grip",
+                desc: "Bingkai bergelombang (wavy) warna matcha latte yang nyaman digenggam dan anti-selip.",
+                theme: "matcha"
+            },
+            {
+                id: "case-crystal-clear",
+                name: "Crystal HD MagSafe Ultra",
+                category: "magsafe",
+                badge: "Super Bening",
+                badgeColor: "bg-sky-100 text-sky-700",
+                price: 59000,
+                originalPrice: 79000,
+                material: "German Bayer TPU + Air-Guard Corners",
+                desc: "Menampilkan warna asli HP kamu dengan kejernihan kristal serta perlindungan jatuh 2 meter.",
+                theme: "crystal"
+            },
+            {
+                id: "case-mocha-leather",
+                name: "Latte Vegan Leather Luxe",
+                category: "armor",
+                badge: "Elegan",
+                badgeColor: "bg-amber-100 text-amber-800",
+                price: 72000,
+                originalPrice: 95000,
+                material: "Premium Microfiber Suede + Vegan Leather",
+                desc: "Tekstur kulit sintetis lembut warna mocha cream dengan lapisan beludru halus di bagian dalam.",
+                theme: "leather"
+            }
+        ];
+
+        // Daftar Model HP per Merek
+        const phoneModelsByBrand = {
+            "iPhone": [
+                "iPhone 16 Pro Max", "iPhone 16 Pro", "iPhone 16",
+                "iPhone 15 Pro Max", "iPhone 15 Pro", "iPhone 15",
+                "iPhone 14 Pro Max", "iPhone 14 Pro", "iPhone 14",
+                "iPhone 13 Pro Max", "iPhone 13 Pro", "iPhone 13",
+                "iPhone 12 Pro Max", "iPhone 12", "iPhone 11", "iPhone XR / XS"
+            ],
+            "Samsung": [
+                "Samsung Galaxy S24 Ultra", "Samsung Galaxy S24 / S24+",
+                "Samsung Galaxy S23 Ultra", "Samsung Galaxy S23",
+                "Samsung Galaxy A55 5G", "Samsung Galaxy A54 5G",
+                "Samsung Galaxy A35 5G", "Samsung Galaxy A34 5G",
+                "Samsung Galaxy A15", "Samsung Galaxy Z Flip 5 / 6"
+            ],
+            "Xiaomi / Redmi": [
+                "Xiaomi 14 / 14T Pro", "Xiaomi 13T",
+                "Redmi Note 13 Pro+ 5G", "Redmi Note 13 Pro", "Redmi Note 13",
+                "Redmi Note 12 Pro", "Redmi Note 12",
+                "POCO X6 Pro 5G", "POCO F6"
+            ],
+            "OPPO": [
+                "OPPO Reno 12 Pro / Reno 12", "OPPO Reno 11 Pro / Reno 11",
+                "OPPO Reno 10 5G", "OPPO A79 5G", "OPPO A60", "OPPO A58", "OPPO A38"
+            ],
+            "Vivo": [
+                "Vivo V30 Pro / V30", "Vivo V29 5G",
+                "Vivo Y100 5G", "Vivo Y28", "Vivo Y27s", "Vivo Y17s"
+            ],
+            "Lainnya": [
+                "Tulis Manual Tipe HP Saya..."
+            ]
+        };
+
+        // Kode Promo Valid
+        const promoCodes = {
+            "CECE10": {
+                code: "CECE10",
+                type: "percent",
+                value: 10,
+                label: "Diskon 10% (CECE10)"
+            },
+            "HEMAT20K": {
+                code: "HEMAT20K",
+                type: "fixed",
+                value: 20000,
+                minSpend: 50000,
+                label: "Potongan Rp 20.000 (HEMAT20K)"
+            },
+            "GRATISONGKIR": {
+                code: "GRATISONGKIR",
+                type: "fixed",
+                value: 15000,
+                minSpend: 45000,
+                label: "Subsidi Ongkir Rp 15.000"
+            }
+        };
+
+        // State Aplikasi
+        let cart = [];
+        let activePromo = null;
+        let currentModalProduct = null;
+        let selectedBrand = "iPhone";
+        let modalQuantity = 1;
+
+        // Format Angka ke Rupiah
+        function formatRupiah(amount) {
+            return "Rp " + amount.toLocaleString("id-ID");
+        }
+
+        // Generator Visual Ilustrasi Casing HP Realistis (HTML + SVG + CSS Lighting)
+        function renderRealisticCaseIllustration(theme, isSmall = false) {
+            const sizeClass = isSmall ? "w-12 h-20 rounded-xl p-1" : "w-36 h-64 rounded-[30px] p-2";
+            const innerRadius = isSmall ? "rounded-lg" : "rounded-[23px]";
+            const camSize = isSmall ? "w-5 h-5 rounded-md p-0.5 gap-0.5 top-1.5 left-1.5" : "w-14 h-14 rounded-2xl p-1.5 gap-1 top-3 left-3";
+            const lensSize = isSmall ? "w-1.5 h-1.5" : "w-4 h-4";
+
+            const cameraModule = (ringColor = "border-stone-400", bgModule = "bg-white/60") => `
+                <div class="absolute ${camSize} ${bgModule} backdrop-blur-md border border-white/80 shadow-sm grid grid-cols-2 items-center justify-items-center z-10">
+                    <div class="${lensSize} rounded-full bg-stone-950 border ${ringColor} flex items-center justify-center">
+                        <div class="w-1/2 h-1/2 rounded-full bg-indigo-950"></div>
+                    </div>
+                    <div class="${lensSize} rounded-full bg-stone-950 border ${ringColor} flex items-center justify-center">
+                        <div class="w-1/2 h-1/2 rounded-full bg-indigo-950"></div>
+                    </div>
+                    <div class="${lensSize} rounded-full bg-stone-950 border ${ringColor} flex items-center justify-center">
+                        <div class="w-1/2 h-1/2 rounded-full bg-indigo-950"></div>
+                    </div>
+                    <div class="w-1.5 h-1.5 rounded-full bg-amber-200"></div>
+                </div>
+            `;
+
+            if (theme === "coquette") {
+                return `
+                <div class="${sizeClass} bg-gradient-to-b from-rose-300 via-pink-200 to-rose-300 shadow-case border-2 border-white relative mx-auto select-none">
+                    <div class="w-full h-full ${innerRadius} bg-[#FFF8FB] relative overflow-hidden flex items-center justify-center">
+                        <div class="absolute inset-0 case-gloss pointer-events-none z-10"></div>
+                        ${cameraModule("border-rose-300", "bg-rose-100/80")}
+                        <svg class="w-3/4 h-3/4 mt-6" viewBox="0 0 100 120" fill="none">
+                            <path d="M50 48C32 28 8 32 15 55C21 74 44 58 50 48Z" fill="#F472B6" stroke="#DB2777" stroke-width="2.5"/>
+                            <path d="M50 48C68 28 92 32 85 55C79 74 56 58 50 48Z" fill="#F472B6" stroke="#DB2777" stroke-width="2.5"/>
+                            <path d="M47 51C38 70 25 88 18 100" stroke="#DB2777" stroke-width="4" stroke-linecap="round"/>
+                            <path d="M53 51C62 70 75 88 82 100" stroke="#DB2777" stroke-width="4" stroke-linecap="round"/>
+                            <circle cx="50" cy="49" r="7" fill="#FBCFE8" stroke="#DB2777" stroke-width="2.5"/>
+                        </svg>
+                    </div>
+                </div>`;
+            }
+
+            if (theme === "aura") {
+                return `
+                <div class="${sizeClass} bg-gradient-to-b from-indigo-300 via-purple-200 to-rose-300 shadow-case border-2 border-white/90 relative mx-auto select-none">
+                    <div class="w-full h-full ${innerRadius} bg-gradient-to-br from-amber-200 via-rose-300 to-indigo-400 relative overflow-hidden flex items-center justify-center">
+                        <div class="absolute inset-0 case-gloss pointer-events-none z-10"></div>
+                        ${cameraModule("border-purple-300", "bg-white/50")}
+                        <div class="${isSmall ? 'w-7 h-7 border-2 mt-3' : 'w-16 h-16 border-[4px] mt-8'} rounded-full border-white/90 shadow-xs flex flex-col items-center justify-end">
+                            <div class="${isSmall ? 'w-0.5 h-1.5 -mb-2' : 'w-1 h-3.5 -mb-4'} bg-white/90 rounded-full"></div>
+                        </div>
+                    </div>
+                </div>`;
+            }
+
+            if (theme === "matte") {
+                return `
+                <div class="${sizeClass} bg-gradient-to-b from-stone-700 to-stone-950 shadow-case border-2 border-stone-600 relative mx-auto select-none">
+                    <div class="w-full h-full ${innerRadius} bg-gradient-to-br from-stone-800 via-neutral-900 to-stone-950 relative overflow-hidden flex items-center justify-center">
+                        <div class="absolute inset-0 case-matte pointer-events-none"></div>
+                        ${cameraModule("border-stone-500", "bg-stone-800/90")}
+                        <div class="${isSmall ? 'w-6 h-6 border-2 mt-3' : 'w-16 h-16 border-[4px] mt-8'} rounded-full border-stone-600/80 flex items-center justify-center">
+                            <span class="text-[7px] tracking-widest text-stone-500 font-bold">PRO</span>
+                        </div>
+                    </div>
+                </div>`;
+            }
+
+            if (theme === "matcha") {
+                return `
+                <div class="${sizeClass} bg-gradient-to-b from-[#A3B18A] to-[#588157] shadow-case border-2 border-[#DAD7CD] relative mx-auto select-none">
+                    <div class="w-full h-full ${innerRadius} bg-[#EDEAE0] relative overflow-hidden flex flex-col items-center justify-center">
+                        <div class="absolute inset-0 case-matte pointer-events-none"></div>
+                        ${cameraModule("border-[#588157]", "bg-[#DAD7CD]/90")}
+                        <div class="mt-8 w-14 h-14 rounded-full bg-[#A3B18A]/40 blur-xs"></div>
+                        <span class="mt-2 text-[9px] font-display font-bold tracking-widest text-[#3A5A40]">MATCHA</span>
+                    </div>
+                </div>`;
+            }
+
+            if (theme === "crystal") {
+                return `
+                <div class="${sizeClass} bg-gradient-to-b from-slate-200 via-white to-sky-100 shadow-case border-2 border-white relative mx-auto select-none">
+                    <div class="w-full h-full ${innerRadius} bg-gradient-to-tr from-slate-100 via-white to-sky-50 relative overflow-hidden flex items-center justify-center">
+                        <div class="absolute inset-0 case-gloss pointer-events-none z-10"></div>
+                        ${cameraModule("border-slate-300", "bg-white/80")}
+                        <div class="${isSmall ? 'w-7 h-7 border-2 mt-3' : 'w-16 h-16 border-[4px] mt-8'} rounded-full border-slate-300/90 shadow-inner flex flex-col items-center justify-end">
+                            <div class="${isSmall ? 'w-0.5 h-1.5 -mb-2' : 'w-1 h-3.5 -mb-4'} bg-slate-300/90 rounded-full"></div>
+                        </div>
+                    </div>
+                </div>`;
+            }
+
+            // leather theme
+            return `
+            <div class="${sizeClass} bg-gradient-to-b from-[#BC8A5F] to-[#8B5E34] shadow-case border-2 border-[#D4A373] relative mx-auto select-none">
+                <div class="w-full h-full ${innerRadius} bg-gradient-to-br from-[#D4A373] via-[#C38E60] to-[#A47148] relative overflow-hidden flex flex-col items-center justify-center">
+                    <div class="absolute inset-0 case-matte opacity-60 pointer-events-none"></div>
+                    ${cameraModule("border-[#7F4F24]", "bg-[#E6CCB2]/90")}
+                    <div class="mt-10 px-2 py-0.5 border border-[#7F4F24]/40 rounded text-[8px] font-display tracking-widest text-[#582F0E] font-bold">
+                        ATELIER
+                    </div>
+                </div>
+            </div>`;
+        }
+
+        // Render Katalog Produk ke Grid
+        function renderProducts(filterCategory = "all") {
+            const grid = document.getElementById("product-grid");
+            const filtered = filterCategory === "all" 
+                ? products 
+                : products.filter(p => p.category === filterCategory);
+
+            grid.innerHTML = filtered.map(product => `
+                <div class="group bg-white rounded-3xl border border-stone-200/80 overflow-hidden shadow-soft hover:shadow-xl transition-all duration-300 flex flex-col">
+                    <!-- Area Ilustrasi Casing HP Realistis -->
+                    <div class="relative pt-8 pb-7 px-6 bg-gradient-to-b from-stone-100/80 to-cream flex items-center justify-center overflow-hidden">
+                        <span class="absolute top-4 left-4 text-[11px] font-bold px-3 py-1 rounded-full ${product.badgeColor} z-20">
+                            ${product.badge}
+                        </span>
+                        <div class="transform group-hover:scale-105 group-hover:-rotate-2 transition-transform duration-500">
+                            ${renderRealisticCaseIllustration(product.theme, false)}
+                        </div>
+                    </div>
+
+                    <!-- Detail Produk -->
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <p class="text-[11px] font-semibold text-stone-400 uppercase tracking-wider">${product.material}</p>
+                            <h3 class="font-display font-bold text-lg text-charcoal mt-1 group-hover:text-brand-600 transition">
+                                ${product.name}
+                            </h3>
+                            <p class="text-stone-500 text-xs sm:text-sm mt-1.5 line-clamp-2 leading-relaxed">
+                                ${product.desc}
+                            </p>
+                        </div>
+
+                        <div class="pt-3 border-t border-stone-100 flex items-center justify-between gap-3">
+                            <div>
+                                <span class="text-xs text-stone-400 line-through block">${formatRupiah(product.originalPrice)}</span>
+                                <span class="font-display font-extrabold text-lg text-charcoal">${formatRupiah(product.price)}</span>
+                            </div>
+
+                            <button onclick="openProductModal('${product.id}')" class="inline-flex items-center gap-2 bg-charcoal hover:bg-brand-600 text-white text-xs sm:text-sm font-semibold px-4 py-3 rounded-2xl transition shadow-xs cursor-pointer active:scale-95">
+                                <i class="fa-solid fa-plus"></i>
+                                <span>Pilih Tipe HP</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join("");
+        }
+
+        // Filter Kategori Produk
+        function filterProducts(category) {
+            document.querySelectorAll(".filter-btn").forEach(btn => {
+                if (btn.dataset.filter === category) {
+                    btn.classList.remove("bg-white", "text-stone-600", "border", "border-stone-200");
+                    btn.classList.add("bg-charcoal", "text-white");
+                } else {
+                    btn.classList.add("bg-white", "text-stone-600", "border", "border-stone-200");
+                    btn.classList.remove("bg-charcoal", "text-white");
+                }
+            });
+            renderProducts(category);
+        }
+
+        // Buka Modal Pilih Tipe HP
+        function openProductModal(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+
+            currentModalProduct = product;
+            modalQuantity = 1;
+            document.getElementById("modal-qty").textContent = modalQuantity;
+            document.getElementById("modal-product-name").textContent = product.name;
+            document.getElementById("modal-product-price").textContent = formatRupiah(product.price);
+            document.getElementById("modal-badge").textContent = product.badge;
+            document.getElementById("modal-case-preview").innerHTML = renderRealisticCaseIllustration(product.theme, true);
+
+            selectPhoneBrand("iPhone");
+
+            const modal = document.getElementById("product-modal");
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+        }
+
+        function closeProductModal() {
+            const modal = document.getElementById("product-modal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+
+        // Pilih Merek HP di Modal
+        function selectPhoneBrand(brand) {
+            selectedBrand = brand;
+            document.querySelectorAll(".brand-opt").forEach(btn => {
+                if (btn.textContent.trim() === brand) {
+                    btn.classList.add("bg-charcoal", "text-white", "border-charcoal");
+                    btn.classList.remove("border-stone-200", "text-stone-700");
+                } else {
+                    btn.classList.remove("bg-charcoal", "text-white", "border-charcoal");
+                    btn.classList.add("border-stone-200", "text-stone-700");
+                }
+            });
+
+            const selectEl = document.getElementById("phone-model-select");
+            const customInput = document.getElementById("custom-phone-input");
+            const models = phoneModelsByBrand[brand] || [];
+
+            selectEl.innerHTML = models.map(m => `<option value="${m}">${m}</option>`).join("");
+
+            if (brand === "Lainnya") {
+                customInput.classList.remove("hidden");
+                customInput.value = "";
+                customInput.focus();
+            } else {
+                customInput.classList.add("hidden");
+            }
+        }
+
+        function handleModelSelectChange() {
+            const selectEl = document.getElementById("phone-model-select");
+            const customInput = document.getElementById("custom-phone-input");
+            if (selectEl.value.includes("Tulis Manual")) {
+                customInput.classList.remove("hidden");
+            } else if (selectedBrand !== "Lainnya") {
+                customInput.classList.add("hidden");
+            }
+        }
+
+        function updateModalQty(delta) {
+            modalQuantity = Math.max(1, modalQuantity + delta);
+            document.getElementById("modal-qty").textContent = modalQuantity;
+        }
+
+        // Tambahkan Item Terpilih ke Keranjang
+        function confirmAddToCart() {
+            if (!currentModalProduct) return;
+
+            let phoneModel = document.getElementById("phone-model-select").value;
+            const customInput = document.getElementById("custom-phone-input");
+
+            if (selectedBrand === "Lainnya" || phoneModel.includes("Tulis Manual")) {
+                const typed = customInput.value.trim();
+                if (!typed) {
+                    showToast("Silakan ketik seri tipe HP kamu dulu ya!", "error");
+                    customInput.focus();
+                    return;
+                }
+                phoneModel = typed;
+            }
+
+            const cartKey = `${currentModalProduct.id}__${phoneModel}`;
+            const existingIndex = cart.findIndex(item => item.key === cartKey);
+
+            if (existingIndex > -1) {
+                cart[existingIndex].qty += modalQuantity;
+            } else {
+                cart.push({
+                    key: cartKey,
+                    productId: currentModalProduct.id,
+                    name: currentModalProduct.name,
+                    price: currentModalProduct.price,
+                    theme: currentModalProduct.theme,
+                    phoneModel: phoneModel,
+                    qty: modalQuantity
+                });
+            }
+
+            closeProductModal();
+            updateCartUI();
+            showToast(`Ditambahkan: ${currentModalProduct.name} (${phoneModel})`, "success");
+            toggleCart(true);
+        }
+
+        // Buka / Tutup Drawer Keranjang
+        function toggleCart(open) {
+            const drawer = document.getElementById("cart-drawer");
+            if (open) {
+                drawer.classList.remove("hidden");
+                updateCartUI();
+            } else {
+                drawer.classList.add("hidden");
+            }
+        }
+
+        // Ubah Qty Item di Keranjang
+        function changeCartItemQty(index, delta) {
+            if (!cart[index]) return;
+            cart[index].qty += delta;
+            if (cart[index].qty <= 0) {
+                cart.splice(index, 1);
+            }
+            updateCartUI();
+        }
+
+        // Salin Kode Promo dari Banner
+        function copyPromoCode(code) {
+            const tempInput = document.createElement("input");
+            tempInput.value = code;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand("copy");
+            document.body.removeChild(tempInput);
+
+            // Otomatis isikan ke input promo di keranjang
+            const promoInput = document.getElementById("promo-input");
+            if (promoInput) promoInput.value = code;
+
+            showToast(`Kode promo "${code}" disalin! Tempel di keranjang.`, "success");
+        }
+
+        // Terapkan Kode Promo di Keranjang
+        function applyPromoFromInput() {
+            const inputEl = document.getElementById("promo-input");
+            const feedbackEl = document.getElementById("promo-feedback");
+            const rawCode = inputEl.value.trim().toUpperCase();
+
+            if (!rawCode) {
+                activePromo = null;
+                feedbackEl.classList.add("hidden");
+                updateCartUI();
+                return;
+            }
+
+            const promo = promoCodes[rawCode];
+            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+            if (!promo) {
+                activePromo = null;
+                feedbackEl.textContent = "Kode promo tidak ditemukan. Coba CECE10 atau HEMAT20K.";
+                feedbackEl.className = "text-xs text-rose-600 font-medium block mt-1";
+                updateCartUI();
+                return;
+            }
+
+            if (promo.minSpend && subtotal < promo.minSpend) {
+                activePromo = null;
+                feedbackEl.textContent = `Minimal belanja ${formatRupiah(promo.minSpend)} untuk kode ${promo.code}.`;
+                feedbackEl.className = "text-xs text-amber-600 font-medium block mt-1";
+                updateCartUI();
+                return;
+            }
+
+            activePromo = promo;
+            feedbackEl.textContent = `Berhasil! ${promo.label} diterapkan.`;
+            feedbackEl.className = "text-xs text-emerald-600 font-semibold block mt-1";
+            showToast(`Kode promo ${promo.code} berhasil dipakai!`, "success");
+            updateCartUI();
+        }
+
+        // Update Tampilan Keranjang & Kalkulasi Harga
+        function updateCartUI() {
+            const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+            document.getElementById("cart-badge").textContent = totalItems;
+
+            const emptyEl = document.getElementById("cart-empty");
+            const itemsContainer = document.getElementById("cart-items-container");
+            const promoBox = document.getElementById("cart-promo-box");
+            const formBox = document.getElementById("checkout-form-box");
+            const footerEl = document.getElementById("cart-footer");
+
+            if (cart.length === 0) {
+                emptyEl.classList.remove("hidden");
+                itemsContainer.classList.add("hidden");
+                promoBox.classList.add("hidden");
+                formBox.classList.add("hidden");
+                footerEl.classList.add("hidden");
+                activePromo = null;
+                return;
+            }
+
+            emptyEl.classList.add("hidden");
+            itemsContainer.classList.remove("hidden");
+            promoBox.classList.remove("hidden");
+            formBox.classList.remove("hidden");
+            footerEl.classList.remove("hidden");
+
+            // Render Daftar Item
+            itemsContainer.innerHTML = cart.map((item, idx) => `
+                <div class="flex items-center gap-3.5 p-3 rounded-2xl bg-stone-50 border border-stone-200/70">
+                    <div class="shrink-0">
+                        ${renderRealisticCaseIllustration(item.theme, true)}
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <h5 class="font-display font-bold text-sm text-charcoal truncate">${item.name}</h5>
+                        <span class="inline-block text-[11px] font-semibold px-2 py-0.5 rounded-md bg-brand-100 text-brand-700 mt-0.5">
+                            ${item.phoneModel}
+                        </span>
+                        <p class="font-bold text-xs text-stone-700 mt-1">${formatRupiah(item.price * item.qty)}</p>
+                    </div>
+                    <div class="flex items-center gap-2 bg-white border border-stone-200 rounded-xl p-1">
+                        <button onclick="changeCartItemQty(${idx}, -1)" class="w-6 h-6 rounded-lg hover:bg-stone-100 text-xs font-bold text-charcoal cursor-pointer">-</button>
+                        <span class="text-xs font-bold w-4 text-center">${item.qty}</span>
+                        <button onclick="changeCartItemQty(${idx}, 1)" class="w-6 h-6 rounded-lg hover:bg-stone-100 text-xs font-bold text-charcoal cursor-pointer">+</button>
+                    </div>
+                </div>
+            `).join("");
+
+            // Hitung Subtotal & Diskon
+            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+            let discountAmount = 0;
+
+            if (activePromo) {
+                if (activePromo.minSpend && subtotal < activePromo.minSpend) {
+                    activePromo = null;
+                    document.getElementById("promo-feedback").classList.add("hidden");
+                } else if (activePromo.type === "percent") {
+                    discountAmount = Math.round(subtotal * (activePromo.value / 100));
+                } else if (activePromo.type === "fixed") {
+                    discountAmount = activePromo.value;
+                }
+            }
+
+            const finalTotal = Math.max(0, subtotal - discountAmount);
+
+            document.getElementById("summary-subtotal").textContent = formatRupiah(subtotal);
+            
+            const discountRow = document.getElementById("summary-discount-row");
+            if (discountAmount > 0 && activePromo) {
+                discountRow.classList.remove("hidden");
+                document.getElementById("summary-discount-label").textContent = `Diskon (${activePromo.code})`;
+                document.getElementById("summary-discount").textContent = `- ${formatRupiah(discountAmount)}`;
+            } else {
+                discountRow.classList.add("hidden");
+            }
+
+            document.getElementById("summary-total").textContent = formatRupiah(finalTotal);
+        }
+
+        // Kirim Pesanan Terformat ke WhatsApp Cece (088289304839)
+        function checkoutViaWhatsApp() {
+            if (cart.length === 0) return;
+
+            const buyerName = document.getElementById("buyer-name").value.trim();
+            const buyerAddress = document.getElementById("buyer-address").value.trim();
+            const buyerNote = document.getElementById("buyer-note").value.trim();
+
+            if (!buyerName) {
+                showToast("Mohon isi Nama Penerima terlebih dahulu ya!", "error");
+                document.getElementById("buyer-name").focus();
+                return;
+            }
+            if (!buyerAddress) {
+                showToast("Mohon isi Alamat Pengiriman terlebih dahulu ya!", "error");
+                document.getElementById("buyer-address").focus();
+                return;
+            }
+
+            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+            let discountAmount = 0;
+            if (activePromo) {
+                discountAmount = activePromo.type === "percent" 
+                    ? Math.round(subtotal * (activePromo.value / 100)) 
+                    : activePromo.value;
+            }
+            const finalTotal = Math.max(0, subtotal - discountAmount);
+
+            // Susun Pesan WhatsApp yang Rapi
+            let message = `Halo Kak *Cece*, saya mau order casing HP dari website *Cece.case*:\n\n`;
+            message += `*DETAIL PESANAN:*\n`;
+            
+            cart.forEach((item, index) => {
+                message += `${index + 1}. *${item.name}*\n`;
+                message += `   • Tipe HP: ${item.phoneModel}\n`;
+                message += `   • Jumlah: ${item.qty} pcs (${formatRupiah(item.price * item.qty)})\n`;
+            });
+
+            message += `\n*RINCIAN PEMBAYARAN:*\n`;
+            message += `• Subtotal: ${formatRupiah(subtotal)}\n`;
+            if (activePromo && discountAmount > 0) {
+                message += `• Kode Promo: *${activePromo.code}* (-${formatRupiah(discountAmount)})\n`;
+            }
+            message += `• *Total Estimasi: ${formatRupiah(finalTotal)}*\n`;
+
+            message += `\n*DATA PENERIMA:*\n`;
+            message += `• Nama: ${buyerName}\n`;
+            message += `• Alamat: ${buyerAddress}\n`;
+            if (buyerNote) {
+                message += `• Catatan: ${buyerNote}\n`;
+            }
+
+            message += `\nMohon info ongkir dan total transfernya ya Kak Cece. Terima kasih!`;
+
+            const waUrl = `https://wa.me/${CECE_WA_NUMBER}?text=${encodeURIComponent(message)}`;
+            window.open(waUrl, "_blank", "noopener,noreferrer");
+        }
+
+        // Notifikasi Toast Pengganti alert()
+        function showToast(text, type = "success") {
+            const container = document.getElementById("toast-container");
+            const toast = document.createElement("div");
+            
+            const bgClass = type === "error" 
+                ? "bg-rose-600 text-white" 
+                : "bg-charcoal text-white border border-stone-700";
+            const iconClass = type === "error" 
+                ? "fa-circle-exclamation text-rose-200" 
+                : "fa-circle-check text-emerald-400";
+
+            toast.className = `${bgClass} px-4 py-3 rounded-2xl shadow-xl text-xs sm:text-sm font-medium flex items-center gap-2.5 max-w-xs sm:max-w-sm transition-all duration-300 transform translate-x-0`;
+            toast.innerHTML = `<i class="fa-solid ${iconClass}"></i><span>${text}</span>`;
+
+            container.appendChild(toast);
+
+            setTimeout(() => {
+                toast.classList.add("opacity-0", "translate-x-4");
+                setTimeout(() => toast.remove(), 300);
+            }, 3200);
+        }
+
+        // Inisialisasi Halaman
+        window.addEventListener("DOMContentLoaded", () => {
+            renderProducts("all");
+        });
+    </script>
+</body>
+</html>
